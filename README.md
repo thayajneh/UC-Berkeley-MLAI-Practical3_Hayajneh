@@ -28,4 +28,4 @@ Use Python, Jupyter and the libraries imported in the notebook. Download the cor
 This is an educational machine learning project, not a deployed marketing system.
 
 ---
-[Academic and research portfolio](https://github.com/thayajneh/ThaierS1)
+[Academic and research portfolio](https://github.com/thayajneh)
